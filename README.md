@@ -1,7 +1,7 @@
 
 # Hi there, I'm Paola! 👋
 
-### Aspiring Front-End Developer
+### Junior Web Developer
 
 I'm currently learning Front-End Development and building my skills through hands-on projects and continuous learning.
 
