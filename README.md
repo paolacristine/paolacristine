@@ -3,7 +3,7 @@
 
 ### Junior Web Developer
 
-I'm currently learning Front-End Development and building my skills through hands-on projects and continuous learning.
+I'm currently learning Web Development and building my skills through hands-on projects and continuous learning.
 
 I enjoy turning ideas into web experiences and exploring how design and code work together.
 
